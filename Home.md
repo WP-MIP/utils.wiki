@@ -12,3 +12,5 @@ A diverse set of global NWP models have been used to generate WP-MIP forecasts. 
 | --- | --- |
 | [Environment and Climate Change Canada (ECCC)](ECCC-Model-Descriptions) | cwao |
 | [European Centre for Medium-Range Weather Forecasts (ECMWF)](ECMWF-Model-Descriptions) | ecmf |
+| [National Oceanic and Atmospheric Administration (NOAA)](NOAA-Model-Descriptions) | kwbc |
+| [Korean Meteorological Agency / Korean Institute of Atmospheric Prediction Systems](KMA_KIAPS-Model-Descriptions) | rksl |
