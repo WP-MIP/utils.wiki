@@ -12,7 +12,14 @@ Physical model contributions from ECCC are identified as [ECCC-GDPS-v1](https://
 | Model Top | 0.1 hPa |
 
 # AI Model
+The GEML model is a graph neural network that provides 6-hourly forecasts of the atmospheric state, based on the Graphcast ([Lam et al. 2023](https://www.science.org/doi/10.1126/science.adi2336)) architecture, trained 'from scratch' with randomly-initialized weights.  It predicts temperature, geopotential, specific humidity, and wind components (horizontal and vertical) at 13 atmospheric levels, and it also gives predictions of sea surface pressure, 2m temperature, and 10m horizontal wind components.
+ 
+The model was trained in three stages, inspired by the Graphcast training curriculum, using the ERA5 reanalysis ([Hersbach et al. 2020](https://rmets.onlinelibrary.wiley.com/doi/10.1002/qj.3803)) at 0.25° at 6-hourly intervals (0000, 0600, 1200, 1800 UTC) from 1979–2015 inclusive and the HRES initial conditions dataset from 2016–2021 inclusive, both downloaded from the [WeatherBench2 repository](https://sites.research.google/gr/weatherbench/) ([Rasp et al. 2024](https://arxiv.org/abs/2308.15560)).  The AdamW optimizer of [Lischilov and Hutter (2019)](https://arxiv.org/abs/1711.05101) was used throughout, with momentum parameters β1=0.9 and β2=0.95 with weight decay of 0.1 applied only to the two-dimensional weight matrices inside the MLP layers.
 
+The first training stage consisted exclusively of 6h predictions with the ERA5 dataset.   This stage lasted for 300,000 batches of 32 forecasts each.  The learning rate increased from 0 to 10<sup>-3</sup> over the first 1,000 batches, then decreased from 10<sup>-3</sup> to 3·10<sup>-7</sup> with a single-stage cosine annealing schedule ([Loshchilov and Hutter 2017](https://arxiv.org/abs/1608.03983)).  The second training stage extended the forecasts to 12 autoregressive steps (72h) with a fixed learning rate of 3·10<sup>-7</sup>, beginning with 2-step forecasts and increasing the forecast length by one step every 1,000 batches.  This forecast stage continued using the ERA5 dataset.  The third training stage was a 'fine-tuning' stage using the HRES dataset, consisting of 5,000 batches of 12-step forecasts with the same constant learning rate of 3·10<sup>-7</sup>.  
+ 
+Model weights are [available](https://huggingface.co/ECCC-ASTD-MRD/geml) under the Canada Open Government license, and these weights are compatible with [Deepmind's graphcast distribution](https://github.com/google-deepmind/graphcast).
+ 
 | Configuration | Value |
 | --- | --- |
 | Grid Spacing | 0.25<sup>o</sup> |
