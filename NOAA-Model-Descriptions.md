@@ -24,13 +24,21 @@ Global-EAGLE-Ensemble is trained using a blend of NCEP operational GDAS analyses
 
 # References
 Han, J., & Bretherton, C. (2019). Tke-based moist eddy-diffusivity mass-flux (EDMF) parameterization for vertical turbulent mixing. Weather and Forecasting, 34, 869–886. https://doi.org/10.1175/Waf-D-18-0146.1
+
 Han, J., Wang, W., Kwon, Y., Hong, S., Tallapragada, V., & Yang, F. (2017). Updates in the NCEP GFS cumulus convection schemes with scale and aerosol awareness. Weather and Forecasting, 32, 2005–2017. https://doi.org/10.1175/Waf-D-17-0046.1
+
 Harris, L., & Lin, S. (2013). A two-way nested global-regional dynamical core on the cubed-sphere grid. Monthly Weather Review, 141, 283–306. https://doi.org/10.1175/Mwr-D-11-00201.1
+
 Lam, R., A. Sanchez-Gonzalez, M. Willson, P. Wirnsberger, M. Fortunato, F. Alet, S. Ravuri, T. Ewalds, Z. Eaton-Rosen, W. Hu, A. Merose, S. Hoyer, G. Holland, O. Vinyals, J. Stott, A. Pritzel, S. Mohamed, and P. Battaglia, 2023: Learning skillful medium-range global weather forecasting. Science, 382, 1416-1421, https://doi.org/doi:10.1126/science.adi2336.
+
 Lin, S.-J., 2004: A “vertically Lagrangian” finite-volume dynamical core for global models. Mon. Wea. Rev., 132, 2293–2307.
 Mlawer, E. J., et al. (1997). Radiative transfer for inhomogeneous atmospheres: RRTM, a validated correlated-k model for the longwave. Journal of Geophysical Research, 102(D14), 16663–16682.  https://doi.org/10.1029/97JD00237
+
 Putman, W. M., and S.-J. Lin, 2007: Finite-volume transport on various cubed-sphere grids. J. Comput. Phys., 227, 55–78.
+
 Tabas, S. S., J. Wang, W. Lei, M. Row, Z. Zhang, L. Zhu, J. Peng, and J. R. Carley, 2025: GFS-Powered Machine Learning Weather Prediction: A Comparative Study on Training GraphCast with NOAA’s GDAS Data for Global Weather Forecasts. NCEP Office Note 521, 33. https://doi.org/10.25923/xd3y-wy31.
 Wang J., Tabas, S. S., Fu B., Cui L., Zhang Z., Zhu L., Peng J., Carley J., 2025: Develop a Hybrid ML and Physical Model Global Ensemble System, NCEP Office Note, under review
+
 Yang, F et al, 2020: Development and Evaluation of NCEP's Global Forecast System Version 16.  UFS [Webnair ](https://ufs.epic-dev.noaa.gov/wp-content/uploads/2020/10/UFS_Webnair_GFSv16_20201022_FanglinYang.pdf)
+
 Zhou, L., et al. (2019). The development of the FV3-based GFS physics suite in the Unified Forecast System. Bulletin of the American Meteorological Society. https://doi.org/10.1175/BAMS-D-19-0276.1
