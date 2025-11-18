@@ -8,14 +8,7 @@ The key component of WP-MIP is the archive of forecasts for 2024 created by proj
 
 A diverse set of global NWP models have been used to generate WP-MIP forecasts.  A basic description of each model is provided here to help data users to understand the source of each forecast contribution.  Further information can be obtained via the citations to the peer-reviewed literature included here.  The naming conventions follow those specified in the [project encoding details](https://confluence.ecmwf.int/display/WPMIP/Encoding+details#Encodingdetails-Centrecodesandmodelversions).
 
-* [Environment and Climate Change Canada (ECCC)](ECCC-Model-Descriptions) - archived under "cwao"
-
-
-## European Centre for Medium-Range Weather Forecasts (ECMWF)
-Forecasts from ECMWF are archived under the identifier "ecmf".
-
-### Physical Model
-
-### AI Model
-
-### Hybrid Model
+| Originating Centre | WMO Identifier |
+| --- | --- |
+| [Environment and Climate Change Canada (ECCC)](ECCC-Model-Descriptions) | cwao |
+| [European Centre for Medium-Range Weather Forecasts (ECMWF)](ECMWF-Model-Descriptions) | ecmf |
