@@ -15,3 +15,4 @@ A diverse set of global NWP models have been used to generate WP-MIP forecasts. 
 | [Centro de Previsão do Tempo e Estudos Climáticos / National Institute for Space Research (CPTEC/INPE)](CPTEC_INPE-Model-Descriptions) | sbsj |
 | [National Oceanic and Atmospheric Administration (NOAA)](NOAA-Model-Descriptions) | kwbc |
 | [Korean Meteorological Agency / Korean Institute of Atmospheric Prediction Systems (KMA/KIAPS)](KMA_KIAPS-Model-Descriptions) | rksl |
+| [Russian Academy of Sciences](RAS-Model-Description) | rums |
