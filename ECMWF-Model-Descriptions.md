@@ -3,6 +3,21 @@ Forecasts from ECMWF are appear only in the Own Initial Conditions (OIC) stream 
 
 # Physical Model
 
+| Configuration | Value |
+| --- | --- |
+| Grid Spacing | XX<sup>o</sup> |
+| Time Step | XX s |
+| Number of Levels | XX |
+| Model Top | XX hPa |
+
 # AI Model
 
+| Configuration | Value |
+| --- | --- |
+| Grid Spacing | XX<sup>o</sup> |
+| Time Step | XX s |
+| Number of Levels | XX |
+| Model Top | XX hPa |
+
 # Hybrid Model
+
