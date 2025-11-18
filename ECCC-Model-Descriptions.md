@@ -13,5 +13,18 @@ Physical model contributions from ECCC are identified as [ECCC-GDPS-v1](https://
 
 # AI Model
 
+| Configuration | Value |
+| --- | --- |
+| Grid Spacing | 0.25<sup>o</sup> |
+| Time Step | 6 h |
+| Number of Levels | 17 |
+| Model Top | 1 hPa |
+
 # Hybrid Model
 
+| Configuration | Value |
+| --- | --- |
+| Grid Spacing | 0.135<sup>o</sup> |
+| Time Step | 450 s |
+| Number of Levels | 84 |
+| Model Top | 0.1 hPa |
