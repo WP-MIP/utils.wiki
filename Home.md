@@ -1,0 +1,28 @@
+#The Weather Prediction Model Intercomparison Project Forecast Documentation
+
+The Weather Prediction Model Intercomparison Project (WP-MIP) aims to identify the strengths and weaknesses of the current generation of physical, hybrid and artificial intelligence (AI)-based models.  These assessments will help to inform the development and deployment of these systems at operational centres.  The [WP-MIP project website](https://www.wcrp-esmo.org/activities/wp-mip) and the [project white paper](https://docs.google.com/document/d/1d6hh2C2YXvGsqgB6mnjhCEsjjHTHLz_HHqwcyqIX-ug/edit?tab=t.0) provide additional background and resources.  The project is led by the [WMO Working Group on Numerical Experimentation (WGNE)](https://www.wcrp-esmo.org/working-groups/wgne/) and is a [WMO Integrated Processing and Prediction Systems (WIPPS)](https://wmo.int/activities/wmo-integrated-processing-and-prediction-system-wipps) AI Pilot Project.
+
+The key component of WP-MIP is the archive of forecasts for 2024 created by project contributors.  This archive is hosted by Environment and Climate Change Canada, and is accessible through the [Project Data Portal](https://hpfx.collab.science.gc.ca/~swpm001).  The forecast archive serves as the basis the for diagnostic and evaluation work that will become the primary scientific output of WP-MIP.
+
+#Model Descriptions
+
+A diverse set of global NWP models have been used to generate WP-MIP forecasts.  A basic description of each model is provided here to help data users to understand the source of each forecast contribution.  Further information can be obtained via the citations to the peer-reviewed literature included here.
+
+## Environment and Climate Change Canada (ECCC)
+Forecasts from ECCC are archived under the identifier "cwao".
+
+### Physical Model
+
+### AI Model
+
+### Hybrid Model
+
+
+## European Centre for Medium-Range Weather Forecasts (ECMWF)
+Forecasts from ECMWF are archived under the identifier "ecmf".
+
+### Physical Model
+
+### AI Model
+
+### Hybrid Model
