@@ -9,7 +9,7 @@ CPTEC/INPE model version used for WP-MIP is the current operational global spect
 | Grid Spacing | 0.18<sup>o</sup> |
 | Time Step | 90 s |
 | Number of Levels | 64 |
-| Model Top | ~1 hPa |
+| Model Top | ~0.066 hPa |
 
 # References
 Bretherton, C.S. and Park, S. (2009) A new moist turbulence parameterization in the Community Atmosphere Model. Journal of Climate, 22, 3422–3448.
