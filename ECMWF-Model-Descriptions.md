@@ -14,12 +14,16 @@ The physical model contribution is based on ECMWF’s operational Integrated For
 
 # AI Model
 
+The Deterministic Artificial Intelligence Forecasting System (AIFS-Single) version 1.1 is a global data-driven forecasting system developed and used operationally at ECMWF. It uses a Graph Neural Network–based encoder–decoder architecture together with a sliding-window transformer processor to produce 6-hourly forecasts. The model predicts temperature, geopotential height, specific humidity, and horizontal and vertical winds on 13 pressure levels, together with a suite of surface and land-surface variables including sea-level pressure, 2 m temperature, 10 m and 100 m winds, total precipitation, snowfall, short-wave and long-wave downwelling radiation, total/low/medium/high cloud cover, soil moisture and soil temperature in the 0-7 cm and 7-28 cm layers, and runoff.
+
+AIFS-Single v1.1 is trained and run at N320 horizontal resolution. It is pre-trained on ERA5 (1979-2022) for ~260 000 steps using a cosine learning-rate schedule that increases from 0 to 10-4 during the first 1 000 steps before decaying to 3x10⁻⁷. A subsequent rollout fine-tuning phase is performed using operational IFS analyses (2016-2022), with a local learning rate decreasing from 8x10-7 to 3x10-7 while progressively increasing the autoregressive forecast horizon. Training uses the AdamW optimiser and an area-weighted mean-squared-error loss with variable-specific scaling and vertically decreasing weights, which reduces the influence of upper-level and vertical-velocity errors. Further details are provided by Lang et al. (2024). Model weights are publicly available under a CC-BY-4.0 license here: https://huggingface.co/ecmwf/aifs-single-1.0
+
 | Configuration | Value |
 | --- | --- |
-| Grid Spacing | XX<sup>o</sup> |
-| Time Step | XX s |
-| Number of Levels | XX |
-| Model Top | XX hPa |
+| Grid Spacing | 0.25<sup>o</sup> |
+| Time Step | 6 h |
+| Number of Levels | 13 |
+| Model Top | 50 hPa |
 
 # Hybrid Model
 
