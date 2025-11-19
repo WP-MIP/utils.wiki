@@ -7,7 +7,7 @@ The U.S. National Centers for Environmental Prediction (NCEP) implemented versio
 | Configuration | Value |
 | --- | --- |
 | Grid Spacing | 0.12<sup>o</sup> |
-| Time Step | XX s |
+| Time Step | 150 s |
 | Number of Levels | 127 |
 | Model Top | 80 km |
 
@@ -20,7 +20,7 @@ Global-EAGLE-Ensemble is trained using a blend of NCEP operational GDAS analyses
 | Grid Spacing | 0.25<sup>o</sup> |
 | Time Step | 6 h |
 | Number of Levels | 13 |
-| Model Top | XX hPa |
+| Model Top | 50 hPa |
 
 # References
 Han, J., & Bretherton, C. (2019). Tke-based moist eddy-diffusivity mass-flux (EDMF) parameterization for vertical turbulent mixing. Weather and Forecasting, 34, 869–886. https://doi.org/10.1175/Waf-D-18-0146.1
