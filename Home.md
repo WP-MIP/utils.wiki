@@ -10,9 +10,10 @@ A diverse set of global NWP models have been used to generate WP-MIP forecasts. 
 
 | Originating Centre | WMO Identifier |
 | --- | --- |
+| [Centro de Previsão do Tempo e Estudos Climáticos / National Institute for Space Research (CPTEC/INPE)](CPTEC_INPE-Model-Descriptions) | sbsj |
 | [Environment and Climate Change Canada (ECCC)](ECCC-Model-Descriptions) | cwao |
 | [European Centre for Medium-Range Weather Forecasts (ECMWF)](ECMWF-Model-Descriptions) | ecmf |
-| [Centro de Previsão do Tempo e Estudos Climáticos / National Institute for Space Research (CPTEC/INPE)](CPTEC_INPE-Model-Descriptions) | sbsj |
+| [Geophysical Fluid Dynamics Laboratory (GFDL)](GFDL-Model-Descriptions) | gfdl |
 | [National Oceanic and Atmospheric Administration (NOAA)](NOAA-Model-Descriptions) | kwbc |
 | [Korean Meteorological Agency / Korean Institute of Atmospheric Prediction Systems (KMA/KIAPS)](KMA_KIAPS-Model-Descriptions) | rksl |
 | [Russian Academy of Sciences](RAS-Model-Description) | rums |
