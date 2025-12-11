@@ -102,7 +102,7 @@ Meteorol. Atmos. Phys., 92,
 
 Tiedtke, M.: A comprehensive mass flux scheme for cumulus
 parameterization in large-scale models, Mon. Weather Rev., 117,
-1779-1800, 1989. https://doi.org/10.1175/1520-0493(1989)117<1779:ACMFSF>2.0.CO;2
+1779-1800, 1989. [DOI](https://doi.org/10.1175/1520-0493(1989)117<1779:ACMFSF>2.0.CO;2)
 
 Zängl, G., Reinert, D., Rípodas, P., and Baldauf, M.: The ICON
 (ICOsahedral Non-hydrostatic) modelling framework of DWD and MPI-M:
