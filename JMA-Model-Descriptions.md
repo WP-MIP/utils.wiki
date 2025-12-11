@@ -16,7 +16,7 @@ GSM employs primitive equations to express resolvable motions and states of the 
 # AI Model
 For WP-MIP, the AI model contribution from JMA is based on the GraphCast ([Lam et al. 2023](https://www.science.org/doi/10.1126/science.adi2336)) architecture. The assets for the model are fine-tuned using the JMA’s global analysis from the GraphCast_operational (trained on ERA5 and IFS HRES).  All of the AI model products are created as research outputs, not for operation. 
 
-Procedures of the fine-tuning are based on [Subich (2024)](https://arxiv.org/abs/2501.19374) with a few modifications, and are divided into 5 stages. In the first stage, 1 step (6 hours) time integration is trained with the learning rate of 7.5e-7. As the stages progress, length of the steps increases. The steps in second, third, fourth and fifth stages are set to 2 (12 hours), 4 (24 hours), 8 (48 hours), and 12 (72 hours) with the learning rate of 2.5e-6, 2.5e-6, 2.5e-7 and 7.5e-7 respectively. 
+Procedures of the fine-tuning are based on [Subich (2025)](https://arxiv.org/abs/2501.19374) with a few modifications, and are divided into 5 stages. In the first stage, 1 step (6 hours) time integration is trained with the learning rate of 7.5e-7. As the stages progress, length of the steps increases. The steps in second, third, fourth and fifth stages are set to 2 (12 hours), 4 (24 hours), 8 (48 hours), and 12 (72 hours) with the learning rate of 2.5e-6, 2.5e-6, 2.5e-7 and 7.5e-7 respectively. 
 
 The training period is from 00UTC 1 January 2020 to 18UTC 28 December 2023.
  
