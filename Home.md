@@ -11,7 +11,7 @@ A diverse set of global NWP models have been used to generate WP-MIP forecasts. 
 | Originating Centre | WMO Identifier |
 | --- | --- |
 | [Centro de Previsão do Tempo e Estudos Climáticos / National Institute for Space Research (CPTEC/INPE)](CPTEC_INPE-Model-Descriptions) | sbsj |
-| China Meteorological Administration (CMA)|(CMA-Model-Descriptions) | babj |
+| [China Meteorological Administration (CMA)](CMA-Model-Descriptions) | babj |
 | [Environment and Climate Change Canada (ECCC)](ECCC-Model-Descriptions) | cwao |
 | [European Centre for Medium-Range Weather Forecasts (ECMWF)](ECMWF-Model-Descriptions) | ecmf |
 | [Geophysical Fluid Dynamics Laboratory (GFDL)](GFDL-Model-Descriptions) | gfdl |
