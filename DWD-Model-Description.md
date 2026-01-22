@@ -50,7 +50,11 @@ the native icosahedral grid, with a refined nest over Europe at about
 mechanism to learn atmospheric dynamics directly from this
 high-resolution training data, enabling fast and efficient weather
 predictions while preserving the native grid structure of the ICON
-model.
+model. AICON model uses 13 model levels, a subset of ICON-DREAM, which
+were linearly interpolated to the WP-MIP pressure levels. 
+
+Note, that AICON is research project of DWD and not yet operational.
+
 
 | Configuration | Value |
 |---|---|
