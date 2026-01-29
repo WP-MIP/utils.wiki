@@ -45,8 +45,7 @@ model was trained on the ICON-DREAM reanalysis dataset, a
 dual-resolution reanalysis produced based on operational March 2024 ICON
 version spanning 15 years (2010-2024). ICON-DREAM provides
 3-hourly global atmospheric states at ~13 km horizontal resolution on
-the native icosahedral grid, with a refined nest over Europe at about
-6.5km. AICON leverages graph neural networks and the attention
+the native icosahedral grid. AICON leverages graph neural networks and the attention
 mechanism to learn atmospheric dynamics directly from this
 high-resolution training data, enabling fast and efficient weather
 predictions while preserving the native grid structure of the ICON
