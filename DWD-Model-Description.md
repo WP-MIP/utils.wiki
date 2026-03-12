@@ -50,7 +50,9 @@ mechanism to learn atmospheric dynamics directly from this
 high-resolution training data, enabling fast and efficient weather
 predictions while preserving the native grid structure of the ICON
 model. AICON model uses 13 model levels, a subset of ICON-DREAM, which
-were linearly interpolated to the WP-MIP pressure levels. 
+were linearly interpolated to the WP-MIP pressure levels. The training 
+uses single 3-hourly prediction steps from ICON-DREAM reanalysis 
+without multi-step autoregressive roll-out.
 
 Note, that AICON is research project of DWD and not yet operational.
 
