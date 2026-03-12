@@ -43,7 +43,8 @@ collaboratively developed by ECMWF and European national
 meteorological services (Anemoi; https://github.com/ecmwf/anemoi). The
 model was trained on the ICON-DREAM reanalysis dataset, a
 dual-resolution reanalysis produced based on operational March 2024 ICON
-version spanning 15 years (2010-2024). ICON-DREAM provides
+version spanning 15 years (2010-2024). Training data spanned 2010-2023, 
+with 2024 reserved for validation and hyperparameter selection. ICON-DREAM provides
 3-hourly global atmospheric states at ~13 km horizontal resolution on
 the native icosahedral grid. AICON leverages graph neural networks and the attention
 mechanism to learn atmospheric dynamics directly from this
