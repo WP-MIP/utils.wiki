@@ -16,7 +16,7 @@ The first stage focused on short-range, 6-hour residual prediction using ERA5 da
  
 | Configuration | Value |
 | --- | --- |
-| Grid Spacing | ?<sup>o</sup> |
+| Grid Spacing | 0.25<sup>o</sup> |
 | Time Step | 6 h |
 | Number of Levels | 13 |
 | Model Top | ? hPa |
