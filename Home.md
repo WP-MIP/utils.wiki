@@ -18,6 +18,6 @@ A diverse set of global NWP models have been used to generate WP-MIP forecasts. 
 | [German Weather Service (DWD)](DWD-Model-Descriptions) | edzw |
 | [Japan Meteorological Agency (JMA)](JMA-Model-Descriptions) | rjtd |
 | [Korean Meteorological Agency / Korean Institute of Atmospheric Prediction Systems (KMA/KIAPS)](KMA_KIAPS-Model-Descriptions) | rksl |
-| [Met Office (UK)](UKMO) | egrr |
+| [Met Office (UK)](UKMO-Model-Descriptions) | egrr |
 | [National Oceanic and Atmospheric Administration (NOAA)](NOAA-Model-Descriptions) | kwbc |
 | [Russian Academy of Sciences](RAS-Model-Descriptions) | rums |
