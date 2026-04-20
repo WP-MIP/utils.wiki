@@ -16,6 +16,13 @@ The atmospheric model is also coupled with a fully dynamical ocean. Details of t
 # AI Model
 The FastNet model is a graph neural network using an encode-process-decode structure on a reduced Gaussian grid developed jointly between the Alan Turing Institute and the Met Office (Daube et al. 2025a, 2025b). FastNet uses an encode-process-decode structure to produce deterministic global weather predictions out to 10 days. The architecture is independent of spatial resolution and we have trained models at 1    and 0.25    resolution, with a six hour time step. FastNet uses a multi-level mesh in the processor, which is able to capture both short-range and long-range patterns in the spatial structure of the atmosphere. The model is pre-trained on ECMWF's ERA5 reanalysis data and then fine-tuned on additional autoregressive rollout steps, which improves accuracy over longer time horizons.
 
+| Configuration | Value |
+| --- | --- |
+| Grid Spacing | O96 (~1<sup>o</sup>)|
+| Time Step | 6 h |
+| Number of Levels | 13 |
+| Model Top | 50 hPa |
+
 # References
 Arakawa, A. and Lamb, V. R.: Computational design of the basic dynamic processes of the UCLA general circulation model, Methods Comput. Phys., 17, 173–265, 1977.
 
