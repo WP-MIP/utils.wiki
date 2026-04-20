@@ -13,12 +13,19 @@ The atmospheric model is also coupled with a fully dynamical ocean. Details of t
 | Number of Levels | 70 |
 | Model Top | 80 km |
 
+# AI Model
+The FastNet model is a graph neural network using an encode-process-decode structure on a reduced Gaussian grid developed jointly between the Alan Turing Institute and the Met Office (Daube et al. 2025a, 2025b). FastNet uses an encode-process-decode structure to produce deterministic global weather predictions out to 10 days. The architecture is independent of spatial resolution and we have trained models at 1    and 0.25    resolution, with a six hour time step. FastNet uses a multi-level mesh in the processor, which is able to capture both short-range and long-range patterns in the spatial structure of the atmosphere. The model is pre-trained on ECMWF's ERA5 reanalysis data and then fine-tuned on additional autoregressive rollout steps, which improves accuracy over longer time horizons.
+
 # References
 Arakawa, A. and Lamb, V. R.: Computational design of the basic dynamic processes of the UCLA general circulation model, Methods Comput. Phys., 17, 173–265, 1977.
 
 Blockley, E., Fiedler, E., Ridley, J., Roberts, L., West, A., Copsey, D., Feltham, D., Graham, T., Livings, D., Rousset, C., Schroeder, D., and Vancoppenolle, M.: The sea ice component of GC5: coupling SI3 to HadGEM3 using conductive fluxes, Geosci. Model Dev., 17, 6799–6817, https://doi.org/10.5194/gmd-17-6799-2024.
 
 Charney, J. G. and Phillips, N. A.: Numerical integration of the quasi-geostrophic equations for barotropic and simple baroclinic flows, J. Meteor., 10, 71–99, https://doi.org/10.1175/1520-0469(1953)0102.0.CO;2, 1953.
+
+Daube, E. G. and Coauthors, 2025: Technical overview and architecture of the FastNet Machine Learning weather prediction model, version 1.0, arXiv, 23 pp, https://doi.org/10.48550/arXiv.2509.17658.
+
+Dunstan, T. and Coauthors, 2025: FastNet: Improving the physical consistency of machine-learning weather prediction models through loss function design, arXiv, 19 pp, https://doi.org/10.48550/arXiv.2509.17601.
 
 Guiavarc'h, C., Storkey, D., Blaker, A. T., Blockley, E., Megann, A., Hewitt, H., Bell, M. J., Calvert, D., Copsey, D., Sinha, B., Moreton, S., Mathiot, P., and An, B.: GOSI9: UK Global Ocean and Sea Ice configurations, Geosci. Model Dev., 18, 377–403, https://doi.org/10.5194/gmd-18-377-2025, 2025.
 
