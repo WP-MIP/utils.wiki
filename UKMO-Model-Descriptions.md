@@ -14,7 +14,7 @@ The atmospheric model is also coupled with a fully dynamical ocean. Details of t
 | Model Top | 80 km |
 
 # AI Model
-The FastNet model is a graph neural network using an encode-process-decode structure on a reduced Gaussian grid developed jointly between the Alan Turing Institute and the Met Office (Daube et al. 2025a; Dunstan et al. 2025). FastNet uses an encode-process-decode structure to produce deterministic global weather predictions out to 10 days. The architecture is independent of spatial resolution and we have trained models at 1    and 0.25    resolution, with a six hour time step. FastNet uses a multi-level mesh in the processor, which is able to capture both short-range and long-range patterns in the spatial structure of the atmosphere. The model is pre-trained on ECMWF's ERA5 reanalysis data and then fine-tuned on additional autoregressive rollout steps, which improves accuracy over longer time horizons.
+The FastNet model is a graph neural network using an encode-process-decode structure on a reduced Gaussian grid developed jointly between the Alan Turing Institute and the Met Office (Daub et al. 2025a; Dunstan et al. 2025). FastNet uses an encode-process-decode structure to produce deterministic global weather predictions out to 10 days. The architecture is independent of spatial resolution and we have trained models at 1    and 0.25    resolution, with a six hour time step. FastNet uses a multi-level mesh in the processor, which is able to capture both short-range and long-range patterns in the spatial structure of the atmosphere. The model is pre-trained on ECMWF's ERA5 reanalysis data and then fine-tuned on additional autoregressive rollout steps, which improves accuracy over longer time horizons.
 
 | Configuration | Value |
 | --- | --- |
@@ -30,7 +30,7 @@ Blockley, E., Fiedler, E., Ridley, J., Roberts, L., West, A., Copsey, D., Feltha
 
 Charney, J. G. and Phillips, N. A.: Numerical integration of the quasi-geostrophic equations for barotropic and simple baroclinic flows, J. Meteor., 10, 71–99, https://doi.org/10.1175/1520-0469(1953)0102.0.CO;2, 1953.
 
-Daube, E. G. and Coauthors, 2025: Technical overview and architecture of the FastNet Machine Learning weather prediction model, version 1.0, arXiv, 23 pp, https://doi.org/10.48550/arXiv.2509.17658.
+Daub, E. G. and Coauthors, 2025: Technical overview and architecture of the FastNet Machine Learning weather prediction model, version 1.0, arXiv, 23 pp, https://doi.org/10.48550/arXiv.2509.17658.
 
 Dunstan, T. and Coauthors, 2025: FastNet: Improving the physical consistency of machine-learning weather prediction models through loss function design, arXiv, 19 pp, https://doi.org/10.48550/arXiv.2509.17601.
 
