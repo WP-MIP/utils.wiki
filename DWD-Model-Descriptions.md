@@ -50,10 +50,11 @@ the native icosahedral grid. AICON leverages graph neural networks and the atten
 mechanism to learn atmospheric dynamics directly from this
 high-resolution training data, enabling fast and efficient weather
 predictions while preserving the native grid structure of the ICON
-model. AICON model uses 13 model levels, a subset of ICON-DREAM, which
-were linearly interpolated to the WP-MIP pressure levels. The training 
+model. The training 
 uses single 3-hourly prediction steps from ICON-DREAM reanalysis 
 without multi-step autoregressive roll-out.
+
+AICON uses 13 model levels, a subset of the ICON-DREAM levels, on a terrain-following hybrid height coordinate (SLEVE2). Interpolation to WP-MIP pressure levels spans several kilometres vertically, which can introduce artificial errors of up to 0.5K in temperature. **Version 00** data uses linear interpolation in pressure. Since the atmospheric lapse rate is approximately constant in the troposphere, interpolation linear in ln(pressure) is more accurate, and is provided as **version 01** data, which we recommend for analysis.
 
 Note, that AICON is research project of DWD and not yet operational.
 
@@ -61,9 +62,9 @@ Note, that AICON is research project of DWD and not yet operational.
 | Configuration | Value |
 |---|---|
 | Grid Spacing | ~13 km (R03B07) |
-| Time Step | [3h] |
-| Number of Levels | [13] |
-| Model Top | [21 km] |
+| Time Step | 3h |
+| Number of Levels | 13 |
+| Model Top | 21 km |
 
 ## References
 
