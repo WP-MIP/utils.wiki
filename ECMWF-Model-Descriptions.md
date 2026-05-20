@@ -25,9 +25,9 @@ AIFS-Single v1.1 is trained and run at N320 horizontal resolution. It is pre-tra
 | Number of Levels | 13 |
 | Model Top | 50 hPa |
 
-# Hybrid Model
+# Hybrid Model - v00
 
-The ECMWF hybrid model consists of the IFS (cycle 49r1) with its large-scale state spectrally nudged toward forecasts from a custom-trained model-level version of AIFS-Single (AIFS-Single-ML). A total wavenumber cutoff of 21 (≈2000 km) is used to restrict nudging to synoptic and planetary scales, where AIFS-Single-ML provides reliable variability. Nudging is applied only to virtual temperature and vorticity, from the surface to just below the tropopause, using relaxation coefficients corresponding to a 12-hour timescale.
+The ECMWF hybrid model consists of the IFS (cycle 49r1) with its large-scale state spectrally nudged toward forecasts from a custom-trained model-level version of AIFS-Single (AIFS-Single-ML). A total wavenumber cutoff of 21 (≈2000 km) is used to restrict nudging to synoptic and planetary scales, where AIFS-Single-ML provides reliable variability. Nudging is applied only to virtual temperature and vorticity, from the surface to just below the tropopause, using relaxation coefficients corresponding to a 12-hour timescale. See Polichtchouk et al. (2026) for more details.
 
 AIFS-Single-ML differs from the operational AIFS-Single in several important respects. Most notably, it is trained to predict the full set of 137 IFS model levels rather than 13 pressure levels, allowing seamless coupling to the IFS without vertical interpolation. The ten-fold increase in predicted fields requires greater model capacity, and thus the latent-space processor width is increased from 1024 to 1536 channels. To maintain computational tractability, AIFS-Single-ML is trained at O96 spectral resolution (~120 km), substantially cheaper than the N320 (~28 km) used operationally. The training follows the AIFS structure of pre-training and rollout phases, but with modifications to avoid excessive smoothing when applied to model-level fields. The model is pre-trained on ERA5 (1979–2020) for 6-hour forecasts, followed by two constant-learning-rate rollout stages: first on ERA5 (1979–2020) and then on operational IFS analyses (2016–2020). To preserve realistic large-scale variability, the autoregressive horizon is limited to 36 h rather than the 72 h used for AIFS-Single, resulting in sharper and more physically consistent large-scale fields for nudging.
 
@@ -39,7 +39,11 @@ AIFS-Single-ML differs from the operational AIFS-Single in several important res
 | Number of Levels | 137 |
 | Model Top | 0.01 hPa |
 
+# Hybrid Model - v01
 
+Identical to Hybrid Model - v00 apart from AIFS-Single-ML has been fine tuned on the operational IFS analyses from 2016–2023 (rather than from 2016–2020 in v00).
+
+# 
 References:
 
 Malardel, S., N. Wedi, W. Deconinck, M. Diamantakis, C. Kuehnlein, G. Mozdzynski, M. Hamrud, and P. Smolarkiewicz (2016). A new grid for the IFS. ECMWF Newsletter No. 146-Winter 2015-16, 30–36.
@@ -49,3 +53,5 @@ ECMWF, R.-D. (2023). IFS documentation cy48r1 - part iv: Physical processes. htt
 ECMWF, R.-D. (2025). IFS documentation cy49r1 - part iv: Physical processes. https://www.ecmwf.int/en/elibrary/81626-ifs-documentation-cy49r1-part-iv-physical-processes
 
 Lang, S., M. Alexe, M. Chantry, J. Dramsch, F. Pinault, B. Raoult, M. C. Clare, C. Lessig, M. Maier-Gerber, L. Magnusson, et al. (2024). Aifs–ecmwf’s data-driven forecasting system. arXiv preprint arXiv:2406.01465.
+
+Polichtchouk, I., Clare, M.C.A., Chantry, M., Gascón, E., Maier-Gerber, M., Vanniere, B. and Lang, S., 2026. Hybrid weather prediction using spectral nudging toward machine-learning forecasts. arXiv preprint arXiv:2604.22522.
