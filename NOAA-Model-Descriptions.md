@@ -27,7 +27,7 @@ Global-EAGLE-Ensemble is trained using a blend of NCEP operational GDAS analyses
 | Version Number | Description |
 | --- | --- |
 | 00 | Initial forecast contribution as described above. |
-| 01 | Update to correct a format conversion error for 00h forecasts of 2-m temperature and MSLP (https://github.com/WP-MIP/.github/issues/56); all other fields are identical to v00. |
+| 01 | Update to correct a format conversion error for 00h forecasts of single-level fields (https://github.com/WP-MIP/.github/issues/56); all pressure-level fields and single-level fields beyond the 00h initialization are identical to v00. |
 
 # References
 Han, J., & Bretherton, C. (2019). Tke-based moist eddy-diffusivity mass-flux (EDMF) parameterization for vertical turbulent mixing. Weather and Forecasting, 34, 869–886. https://doi.org/10.1175/Waf-D-18-0146.1
