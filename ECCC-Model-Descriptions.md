@@ -40,7 +40,7 @@ Model weights are [available](https://huggingface.co/ECCC-ASTD-MRD/geml) under t
 | --- | --- |
 | 00 | Initial forecast contribution as described above. |
 | 01 | Reproduction of v00 following supercomputer migration. |
-| 02 | The GEML model is fine-tuned on the July 2020 to Dec 2023 with ECCC analyses.  This is the version of GEML used to guide the operational hybrid model. |
+| 02 | The GEML model is fine-tuned on ECCC analyses for the period July 2020 to Dec 2023.  This is the version of GEML used to guide the operational hybrid model. |
 
 # Hybrid Model
 The ECCC hybrid model consists of the [GDPS physical model](#physical-model) described above, with the large-scale state spectrally nudged to the [GEML AI model](#ai-model) solution.  A cutoff wavelength of ~2500 km is used to avoid nudging scales where GEML has deficient variability, with nudging applied only in the free-troposphere and only to the temperature and horizontal winds.  Time-varying nudging applies larger corrections near the 6-hourly forecast increments of GEML to avoid nudging towards a time-interpolated solution.  The equivalent temporally uniform nudging coefficients would have a relaxation time scale of 12 h.  A more complete description of the ECCC hybrid model is provided by [Husain et al. 2025](https://journals.ametsoc.org/view/journals/wefo/40/9/WAF-D-24-0139.1.xml).
