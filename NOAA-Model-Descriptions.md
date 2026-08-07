@@ -24,7 +24,7 @@ Global-EAGLE-Ensemble is trained using a blend of NCEP operational GDAS analyses
 
 ## AI Model Versions
 
-| Version Number | Description |
+| Version | Description |
 | --- | --- |
 | 00 | Initial forecast contribution as described above. |
 | 01 | Update to correct a format conversion error for 00h forecasts of single-level fields (https://github.com/WP-MIP/.github/issues/56); all pressure-level fields and single-level fields beyond the 00h initialization are identical to v00. |
