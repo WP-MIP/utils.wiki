@@ -11,6 +11,13 @@ Physical model contributions from ECCC are identified as [ECCC-GDPS-v1](https://
 | Number of Levels | 84 |
 | Model Top | 0.1 hPa |
 
+## Physical Model Versions
+
+| Version | Description |
+| --- | --- |
+| 00 | Initial forecast contribution as described above. |
+| 01 | Reproduction of v00 following supercomputer migration. |
+
 # AI Model
 The GEML model is a graph neural network that provides 6-hourly forecasts of the atmospheric state, based on the Graphcast ([Lam et al. 2023](https://www.science.org/doi/10.1126/science.adi2336)) architecture, trained 'from scratch' with randomly-initialized weights.  It predicts temperature, geopotential, specific humidity, and wind components (horizontal and vertical) at 13 atmospheric levels, and it also gives predictions of sea surface pressure, 2m temperature, and 10m horizontal wind components.  Although the model also predicts precipitation, this field **should not be used for verification** because of [problems in the fine-tuning step](https://github.com/WP-MIP/.github/issues/46).
  
