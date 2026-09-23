@@ -13,6 +13,8 @@ The physical model contribution is based on ECMWF’s operational Integrated For
 | Model Top | 0.01 hPa |
 
 ## Physical Model Versions
+
+| Version | Description |
 | --- | --- |
 | 00 | Initial forecast contribution as described above. |
 | 01 | Copy of v00 but with the [gh](https://codes.ecmwf.int/grib/param-db/156) field converted to height. |
@@ -31,6 +33,8 @@ AIFS-Single v1.1 is trained and run at N320 horizontal resolution. It is pre-tra
 | Model Top | 50 hPa |
 
 ## AI Model Versions
+
+| Version | Description |
 | --- | --- |
 | 00 | Initial forecast contribution as described above. |
 | 01 | Copy of v00 but with the [gh](https://codes.ecmwf.int/grib/param-db/156) field converted to height. |
@@ -50,6 +54,8 @@ AIFS-Single-ML differs from the operational AIFS-Single in several important res
 | Model Top | 0.01 hPa |
 
 ## Hybrid Model Versions
+
+| Version | Description |
 | --- | --- |
 | 00 | Initial forecast contribution as described above. |
 | 01 | The AIFS-Single_ML guide has been fine-tuned on operational IFS analyses from 2016–2023 (rather than from 2016–2020 in v00). |
