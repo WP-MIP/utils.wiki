@@ -12,6 +12,11 @@ The physical model contribution is based on ECMWF’s operational Integrated For
 | Number of Levels | 137 |
 | Model Top | 0.01 hPa |
 
+## Physical Model Versions
+| --- | --- |
+| 00 | Initial forecast contribution as described above. |
+| 01 | Copy of v00 but with the [gh](https://codes.ecmwf.int/grib/param-db/156) field converted to height. |
+
 # AI Model
 
 The Deterministic Artificial Intelligence Forecasting System (AIFS-Single) version 1.1 is a global data-driven forecasting system developed and used operationally at ECMWF. It uses a Graph Neural Network–based encoder–decoder architecture together with a sliding-window transformer processor to produce 6-hourly forecasts. The model predicts temperature, geopotential height, specific humidity, and horizontal and vertical winds on 13 pressure levels, together with a suite of surface and land-surface variables including sea-level pressure, 2 m temperature, 10 m and 100 m winds, total precipitation, snowfall, short-wave and long-wave downwelling radiation, total/low/medium/high cloud cover, soil moisture and soil temperature in the 0-7 cm and 7-28 cm layers, and runoff.
@@ -25,7 +30,12 @@ AIFS-Single v1.1 is trained and run at N320 horizontal resolution. It is pre-tra
 | Number of Levels | 13 |
 | Model Top | 50 hPa |
 
-# Hybrid Model - v00
+## AI Model Versions
+| --- | --- |
+| 00 | Initial forecast contribution as described above. |
+| 01 | Copy of v00 but with the [gh](https://codes.ecmwf.int/grib/param-db/156) field converted to height. |
+
+# Hybrid Model
 
 The ECMWF hybrid model consists of the IFS (cycle 49r1) with its large-scale state spectrally nudged toward forecasts from a custom-trained model-level version of AIFS-Single (AIFS-Single-ML). A total wavenumber cutoff of 21 (≈2000 km) is used to restrict nudging to synoptic and planetary scales, where AIFS-Single-ML provides reliable variability. Nudging is applied only to virtual temperature and vorticity, from the surface to just below the tropopause, using relaxation coefficients corresponding to a 12-hour timescale. See Polichtchouk et al. (2026) for more details.
 
@@ -39,12 +49,13 @@ AIFS-Single-ML differs from the operational AIFS-Single in several important res
 | Number of Levels | 137 |
 | Model Top | 0.01 hPa |
 
-# Hybrid Model - v01
+## Hybrid Model Versions
+| --- | --- |
+| 00 | Initial forecast contribution as described above. |
+| 01 | The AIFS-Single_ML guide has been fine-tuned on operational IFS analyses from 2016–2023 (rather than from 2016–2020 in v00). |
 
-Identical to Hybrid Model - v00 apart from AIFS-Single-ML has been fine tuned on the operational IFS analyses from 2016–2023 (rather than from 2016–2020 in v00).
 
-# 
-References:
+# References:
 
 Malardel, S., N. Wedi, W. Deconinck, M. Diamantakis, C. Kuehnlein, G. Mozdzynski, M. Hamrud, and P. Smolarkiewicz (2016). A new grid for the IFS. ECMWF Newsletter No. 146-Winter 2015-16, 30–36.
 
