@@ -18,6 +18,7 @@ The physical model contribution is based on ECMWF’s operational Integrated For
 | --- | --- |
 | 00 | Initial forecast contribution as described above. |
 | 01 | Copy of v00 but with the [gh](https://codes.ecmwf.int/grib/param-db/156) field converted to height. |
+| 02 | Copy of v01 but with the [tp](https://github.com/WP-MIP/.github/issues/40) field converted from m to kg/m2 (equivalent to mm). |
 
 # AI Model
 
@@ -59,7 +60,7 @@ AIFS-Single-ML differs from the operational AIFS-Single in several important res
 | --- | --- |
 | 00 | Initial forecast contribution as described above. |
 | 01 | The AIFS-Single_ML guide has been fine-tuned on operational IFS analyses from 2016–2023 (rather than from 2016–2020 in v00). |
-
+| 02 | Copy of v01 but with the [tp](https://github.com/WP-MIP/.github/issues/40) field converted from m to kg/m2 (equivalent to mm). |
 
 # References:
 
