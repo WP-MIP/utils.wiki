@@ -1,4 +1,4 @@
-# Forecast Model Documentation for WP-MIP
+# Documentation for WP-MIP
 
 The Weather Prediction Model Intercomparison Project (WP-MIP) aims to identify the strengths and weaknesses of the current generation of physical, hybrid and artificial intelligence (AI)-based models.  These assessments will help to inform the development and deployment of these systems at operational centres.  The [WP-MIP project website](https://www.wcrp-esmo.org/activities/wp-mip) and the [project white paper](https://docs.google.com/document/d/1d6hh2C2YXvGsqgB6mnjhCEsjjHTHLz_HHqwcyqIX-ug/edit?tab=t.0) provide additional background and resources.  The project is led by the [WMO Working Group on Numerical Experimentation (WGNE)](https://www.wcrp-esmo.org/working-groups/wgne/) and is a [WMO Integrated Processing and Prediction Systems (WIPPS)](https://wmo.int/activities/wmo-integrated-processing-and-prediction-system-wipps) AI Pilot Project.
 
