@@ -26,7 +26,7 @@ A diverse set of global NWP models have been used to generate WP-MIP forecasts. 
 
 Derived datasets that are of potential interest across the WP-MIP community are shared through the [WP-MIP Data Portal](https://hpfx.collab.science.gc.ca/~swpm001/selector.html).  These datasets are generally based on the forecasts from the contributions described above, and contain information about important features or processes within the predictions (i.e., cyclone tracking).
 
-## Observation-based Datasets
+## Observation-Based Datasets
 
 Observation-based datasets are complementary to WP-MIP forecasts and have been reformatted to ease direct comparison.  These datasets are available under the "observations" product type in the [WP-MIP Data Portal](https://hpfx.collab.science.gc.ca/~swpm001/selector.html).
 
